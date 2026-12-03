@@ -6,7 +6,11 @@
 
 顾客在 [ShaoShop 微信小程序](https://github.com/HuaHua-Technophile/ShaoShop) 里逛商城，管理人员在管理端整理商品的分类、标签和规格。登录后，页面根据服务端返回的菜单建立导航，最近打开的页面会留在顶部标签栏。前端使用 Vue 3、TypeScript、Vite 和 Element Plus。
 
-[看在线项目介绍](https://huahua-technophile.github.io/ShaoShop-Admin/) · [在本机运行](#在本机运行)
+[🗂️ 看商品分类](#从商品分类看起) · [🔎 排查菜单](#在测试环境走一遍商品分类)
+
+[项目网站](https://huahua-technophile.github.io/ShaoShop-Admin/) · [🧰 本机运行](#在本机运行)
+
+只有前端源码时，最直接的读法是先把商品分类、标签、规格这三页认出来。拿到有权限的测试 API 后，再跟着下面的菜单流程图核对登录到分类页这一段。
 
 ## 从商品分类看起
 
