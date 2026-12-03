@@ -1,98 +1,54 @@
-<p align="center">
-  <img src="https://imglink.win/image/2025/07/11/GWAZu.png" alt="ShaoShop Logo" width="200">
-</p>
+# 韶商汇管理端 · ShaoShop-Admin
 
-<h1 align="center">ShaoShop-Admin - 韶商汇商城后台管理系统</h1>
+![包装台、包裹和分类卡片](docs/showcase/banner.jpg)
 
-<p align="center">
-  <strong>一站式本地购物平台 · 韶汇苑，更惠源，为会员</strong>
-</p>
+*生成插图，非后台界面截图。*
 
-<p align="center">
-  <a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin"><img src="https://img.shields.io/github/stars/HuaHua-Technophile/ShaoShop-Admin?style=flat&logo=github" alt="Stars"></a>
-  <a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin"><img src="https://img.shields.io/github/forks/HuaHua-Technophile/ShaoShop-Admin?style=flat&logo=github" alt="Forks"></a>
-  <a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin"><img src="https://img.shields.io/github/repo-size/HuaHua-Technophile/ShaoShop-Admin?style=flat" alt="Repo Size"></a>
-  <img src="https://img.shields.io/badge/platform-Vue3%20%7C%20Vite-blue?style=flat" alt="Platform">
-</p>
+顾客在 [ShaoShop 微信小程序](https://github.com/HuaHua-Technophile/ShaoShop) 里逛商城，管理人员在管理端整理商品的分类、标签和规格。登录后，页面根据服务端返回的菜单建立导航，最近打开的页面会留在顶部标签栏。前端使用 Vue 3、TypeScript、Vite 和 Element Plus。
 
-## 📖 简介
+[看在线项目介绍](https://huahua-technophile.github.io/ShaoShop-Admin/) · [在本机运行](#在本机运行)
 
-ShaoShop-Admin 是一个基于 Vue 3、Vite 和 Element Plus 的现代化商城后台管理系统。它提供了一套完整的功能，旨在帮助您轻松管理商城的方方面面，包括商品、订单、用户、营销活动等。
+## 从商品分类看起
 
-本项目使用了最新的前端技术栈，采用响应式布局，致力于提供一个高效、美观且易于使用的管理界面。
+打开「商品分类」，可以按名称、分类 ID、父分类 ID 或状态筛选。展开表格中的一行，就能看到已有的子分类。标签和规格使用各自的页面维护，不用在一张表里录完所有信息。
 
-## 🛠️ 技术栈
+| 源码入口 | 可以看到什么 |
+| --- | --- |
+| [商品分类](src/views/ProductClassification/)、[商品标签](src/views/ProductLabel/)、[商品规格](src/views/ProductSpecifications/) | 查询、编辑与列表交互，分类树和规格明细 |
+| [满减规则](src/views/ReductionRules/) | 规则列表、门槛、优惠金额、生效时段，以及新增和编辑表单 |
+| [角色](src/views/RoleManagement/)、[菜单](src/views/MenuManagement/)、[字典](src/views/DictManagement/)、[站内信](src/views/SystemMessage/) | 角色关联菜单、系统数据维护和消息查看等管理界面 |
 
-- **核心技术**: ![Vue.js](https://img.shields.io/badge/Vue.js-3.x-4FC08D?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat) ![Pinia](https://img.shields.io/badge/Pinia-2.x-FFD859?style=flat) ![Vue Router](https://img.shields.io/badge/Vue_Router-4.x-35495E?style=flat)
-- **UI & 样式**: ![Element Plus](https://img.shields.io/badge/Element_Plus-2.x-409EFF?style=flat) ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.x-7952B3?style=flat) ![Sass](https://img.shields.io/badge/Sass-1.x-CC6699?style=flat) ![BetterScroll](https://img.shields.io/badge/BetterScroll-2.x-42b883?style=flat)
-- **构建 & 工具**: ![Vite](https://img.shields.io/badge/Vite-4.x-646CFF?style=flat) ![Axios](https://img.shields.io/badge/Axios-1.x-5A29E4?style=flat) ![Lodash](https://img.shields.io/badge/Lodash-4.x-3492FF?style=flat)
+商品列表、订单列表、退款申请、优惠券和财务报表等页面仍有占位。GitHub Pages 展示项目说明，管理端登录和数据操作需要另行提供兼容的 API 与测试账号。
 
-## ✨ 功能列表
+## 在本机运行
 
-- **🏠 首页:** 工作台，展示核心数据和快捷入口。
-- **📦 商品管理:** 商品列表、商品分类、商品标签、商品规格、商品评论
-- **📄 订单管理:** 订单列表、退款申请
-- **📈 营销管理:** 优惠券管理、满减规则、轮播图管理、广告管理
-- **👥 用户管理:** 会员列表、角色管理、管理员列表
-- **💰 财务管理:** 财务报表、发票管理
-- **⚙️ 系统管理:** 菜单管理、字典管理、公告管理、系统消息
-- **📊 统计报告:** 多维度数据统计与分析。
+使用 Node.js 22 和 pnpm 9，按仓库锁文件安装依赖：
 
-## 🚀 项目设置
-
-### 环境要求
-
-- Node.js >=16.0.0
-- pnpm (本项目标准包管理器)
-
-> [!TIP]
-> 本项目使用 [pnpm](https://pnpm.io/zh/) 作为包管理器。如果您的环境中还未安装 pnpm，可以通过以下命令进行全局安装：
->
-> ```bash
-> npm install -g pnpm
-> ```
-
-### 📦 安装依赖
-
-```bash
-pnpm install
+```sh
+git clone https://github.com/HuaHua-Technophile/ShaoShop-Admin.git
+cd ShaoShop-Admin
+pnpm install --frozen-lockfile
 ```
 
-### 🧑‍💻 启动项目
+启动前，先把本地工作副本中 `src/api/instance.ts` 的 `baseURL` 换成你有权限使用的测试 API。登录页一打开就会请求插图接口。清空表单预填值，并使用测试账号，避免把账号或接口配置提交到仓库。
 
-```bash
-pnpm run dev
+```sh
+pnpm dev --host 127.0.0.1
 ```
 
-### 🏗️ 项目打包
+在浏览器中打开 Vite 打印的本机地址。
 
-```bash
-pnpm run build
+`pnpm build` 先做 TypeScript 检查，再构建前端。在 Node.js 22.23.2 和 pnpm 9.15.9 上使用当前锁文件时，`vue-tsc 1.8.27` 和 `TypeScript 5.8.3` 的组合会在类型检查阶段报错。需要仅生成静态构建产物时，可以直接运行 Vite，这条命令会跳过类型检查：
+
+```sh
+pnpm exec vite build
 ```
 
-### 🔍 预览打包结果
+在已配置测试 API、清空表单预填值的前提下，可用 `pnpm preview --host 127.0.0.1` 在本机查看构建产物。
 
-```bash
-pnpm run preview
-```
+## 源码导航
 
-## 📁 目录结构
+- [src/views/](src/views/) 按业务页面分目录。
+- [src/router/](src/router/) 管理基础路由与登录后导航，[src/stores/](src/stores/) 保存菜单、访问记录和主题状态。
+- [src/api/](src/api/) 封装 Vue 前端使用的请求，[src/components/](src/components/) 提供表格、抽屉与筛选组件。
 
-```
-ShaoShop-Admin/
-├── src/
-│   ├── api/              # API 请求模块
-│   ├── assets/           # 静态资源 (图片、样式等)
-│   ├── components/       # 全局公共组件
-│   ├── router/           # 路由配置
-│   ├── stores/           # Pinia 状态管理
-│   ├── styles/           # 全局样式
-│   ├── utils/            # 工具函数
-│   ├── views/            # 页面视图组件
-│   ├── App.vue           # 根组件
-│   └── main.ts           # 应用入口文件
-├── .gitignore            # Git 忽略配置
-├── index.html            # HTML 入口文件
-├── package.json          # 项目依赖与脚本配置
-└── README.md             # 项目说明文档
-```
