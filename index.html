@@ -3,66 +3,125 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>韶商汇商城后台</title>
-  <meta name="description" content="ShaoShop-Admin 是韶商汇商城的 Web 管理端源码，基于 Vue 3、TypeScript、Vite 和 Element Plus。">
+  <meta name="theme-color" content="#f6f3ea">
+  <title>韶商汇后台 · ShaoShop-Admin</title>
+  <meta name="description" content="ShaoShop-Admin 是韶商汇商城的后台前端。查看商品分类、标签、规格和系统管理的源码，以及启动前端所需的环境。">
   <link rel="canonical" href="https://huahua-technophile.github.io/ShaoShop-Admin/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="韶商汇商城后台">
-  <meta property="og:description" content="ShaoShop-Admin 是韶商汇商城的 Web 管理端源码，基于 Vue 3、TypeScript、Vite 和 Element Plus。">
-  <meta property="og:url" content="https://huahua-technophile.github.io/ShaoShop-Admin/">
   <meta property="og:locale" content="zh_CN">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="韶商汇商城后台">
-  <meta name="twitter:description" content="ShaoShop-Admin 是韶商汇商城的 Web 管理端源码，基于 Vue 3、TypeScript、Vite 和 Element Plus。">
-  <style>
-    :root { --accent: #075e59; --tint: #e1f2ee; --surface: #f5fbf9; }
-    :root { color-scheme: light; font-family: system-ui, 'Microsoft YaHei', sans-serif; line-height: 1.65; }
-* { box-sizing: border-box; }
-body { margin: 0; background: var(--surface); color: #191b26; }
-a { color: var(--accent); text-underline-offset: .2em; }
-a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
-.skip { position: absolute; top: .6rem; left: .6rem; padding: .65rem; background: white; transform: translateY(-150%); }
-.skip:focus { transform: none; }
-.shell { width: min(64rem, calc(100% - 2.5rem)); margin-inline: auto; }
-.top { padding: 1rem 0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .3rem 1rem; font-size: .91rem; }
-.top a { display: inline-flex; align-items: center; min-height: 2.75rem; }
-.category { margin: 0; color: var(--accent); font-weight: 700; }
-.hero { background: var(--tint); border-radius: clamp(1rem, 3vw, 2.4rem); border: 1px solid color-mix(in srgb, var(--accent) 17%, transparent); padding: clamp(1.4rem, 6.5vw, 5rem); }
-h1 { margin: 0; color: #191b26; font-size: clamp(2.2rem, 7vw, 4.75rem); line-height: 1.13; letter-spacing: -.04em; overflow-wrap: anywhere; }
-.lede { max-width: 39em; margin: 1.15rem 0 0; font-size: clamp(1rem, 2vw, 1.25rem); }
-.actions { display: flex; flex-wrap: wrap; gap: .45rem 1rem; align-items: center; margin-top: 1.5rem; }
-.actions a { display: inline-flex; align-items: center; min-height: 2.75rem; }
-.button { padding: .48rem .94rem; background: var(--accent); color: white; border-radius: .55rem; font-weight: 650; text-decoration: none; }
-.button:hover { text-decoration: underline; }
-.details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; margin: 1rem 0; }
-article { background: white; border: 1px solid #dde0e7; border-radius: 1rem; padding: clamp(1rem, 2.7vw, 1.75rem); }
-h2 { font-size: 1.17rem; margin: 0 0 .4rem; line-height: 1.45; }
-article p { margin: 0; color: #3c4150; }
-footer { color: #454a58; padding: .6rem 0 2rem; font-size: .92rem; }
-footer a { display: inline-flex; align-items: center; min-height: 2.75rem; margin-right: .8rem; }
-@media (max-width: 40rem) { .details { grid-template-columns: 1fr; } }
-  </style>
+  <meta property="og:title" content="韶商汇后台 · ShaoShop-Admin">
+  <meta property="og:description" content="从登录与授权菜单到商品分类和系统管理，读懂韶商汇商城的后台前端。">
+  <meta property="og:url" content="https://huahua-technophile.github.io/ShaoShop-Admin/">
+  <meta property="og:image" content="https://huahua-technophile.github.io/ShaoShop-Admin/assets/banner.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="韶商汇后台封面，左侧为项目名，右侧为包裹、分类卡与工作台构成的插图">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
-<body>
-  <a class="skip" href="#content">跳到项目介绍</a>
-  <header class="shell top">
-    <p class="category">Vue 3 管理界面</p>
-    <a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin">GitHub 仓库</a>
-  </header>
-  <main class="shell" id="content" tabindex="-1">
-    <section class="hero" aria-labelledby="title">
-      <h1 id="title">韶商汇商城后台</h1>
-      <p class="lede">ShaoShop-Admin 是韶商汇商城的 Web 管理端源码，基于 Vue 3、TypeScript、Vite 和 Element Plus。</p>
-      <nav class="actions" aria-label="项目链接">
-        <a class="button" href="https://github.com/HuaHua-Technophile/ShaoShop-Admin/blob/main/README.md">查看 README</a>
-        <a href="https://github.com/HuaHua-Technophile/ShaoShop">商城客户端源码</a>
+<body id="top">
+  <a class="skip" href="#main-content">跳到正文</a>
+  <header class="page-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top">韶商汇后台</a>
+      <nav aria-label="介绍页导航">
+        <a href="#modules">页面与源码</a>
+        <a href="#development">本机开发</a>
+        <a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin">GitHub<span aria-hidden="true"> ↗</span></a>
       </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="wrap hero" aria-labelledby="project-title">
+      <div class="intro">
+        <p class="context">韶商汇商城 · 后台前端</p>
+        <h1 id="project-title">韶商汇后台 <span lang="en">ShaoShop-Admin</span></h1>
+        <p>从整理商品分类和规格，到设置角色、菜单与字典。这个仓库保存了韶商汇商城后台的浏览器端页面和接口调用。</p>
+        <div class="hero-links">
+          <a class="button" href="#modules">看看有哪些页面<span aria-hidden="true"> ↓</span></a>
+          <a class="text-link" href="https://github.com/HuaHua-Technophile/ShaoShop-Admin/blob/main/README.md">打开 README<span aria-hidden="true"> ↗</span></a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="assets/workbench.jpg" width="1400" height="933" alt="工作台上放着包裹、分类卡片、剪刀与胶带" fetchpriority="high" decoding="async">
+        <figcaption>生成插图，展示商品整理场景。</figcaption>
+      </figure>
     </section>
-    <section class="details" aria-label="项目详情">
-      <article><h2>管理界面</h2><p>源码展示商品、订单、用户和营销活动等管理模块的界面。</p></article>
-      <article><h2>客户端与后台</h2><p>小程序客户端由 ShaoShop 仓库维护。管理端的依赖安装、开发与构建步骤见 README。</p></article>
+
+    <section class="route-band" aria-labelledby="route-title">
+      <div class="wrap route-inner">
+        <div>
+          <h2 id="route-title">登录后，菜单决定入口</h2>
+          <p>前端读取接口返回的授权菜单，再注册相应路由。工作区会保留访问过的页面标签。</p>
+        </div>
+        <ol class="route">
+          <li><strong>登录</strong><a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin/blob/main/src/router/index.ts">登录与路由守卫<span aria-hidden="true"> ↗</span></a></li>
+          <li><strong>取得授权菜单</strong><a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin/tree/main/src/utils/addMenuRouter">动态路由逻辑<span aria-hidden="true"> ↗</span></a></li>
+          <li><strong>进入工作区</strong><a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin/blob/main/src/views/Main.vue">后台页面框架<span aria-hidden="true"> ↗</span></a></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="wrap modules" id="modules" aria-labelledby="modules-title">
+      <div class="module-heading">
+        <h2 id="modules-title">现有页面与接口</h2>
+        <p>这些模块已有页面逻辑和对应的请求代码。打开链接，可直接查看相关实现。</p>
+      </div>
+      <dl class="module-list">
+        <div>
+          <dt>商品资料</dt>
+          <dd>
+            <p>按分类名称、分类 ID、父分类或状态筛选，展开查看子分类。商品标签与规格各有独立页面。</p>
+            <ul>
+              <li><a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin/tree/main/src/views/ProductClassification">分类</a></li>
+              <li><a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin/tree/main/src/views/ProductLabel">标签</a></li>
+              <li><a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin/tree/main/src/views/ProductSpecifications">规格</a></li>
+            </ul>
+          </dd>
+        </div>
+        <div>
+          <dt>满减规则</dt>
+          <dd>
+            <p>规则列表包含触发金额、优惠金额、启用状态与生效时段。</p>
+            <ul><li><a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin/tree/main/src/views/ReductionRules">满减规则</a></li></ul>
+          </dd>
+        </div>
+        <div>
+          <dt>系统设置</dt>
+          <dd>
+            <p>管理后台用户、角色、菜单和字典。站内信提供按日期和阅读状态筛选的视图。</p>
+            <ul>
+              <li><a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin/tree/main/src/views/UserManagement">用户</a></li>
+              <li><a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin/tree/main/src/views/RoleManagement">角色</a></li>
+              <li><a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin/tree/main/src/views/MenuManagement">菜单</a></li>
+              <li><a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin/tree/main/src/views/DictManagement">字典</a></li>
+              <li><a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin/tree/main/src/views/SystemMessage">站内信</a></li>
+            </ul>
+          </dd>
+        </div>
+      </dl>
+      <p class="status"><strong>开发进度</strong> 订单列表、退款申请、会员管理、财务和统计报告等仍为占位视图。</p>
+    </section>
+
+    <section class="development" id="development" aria-labelledby="development-title">
+      <div class="wrap development-inner">
+        <div>
+          <h2 id="development-title">在本机开发</h2>
+          <p>前端使用 Vue 3、TypeScript、Vite 和 Element Plus。实际登录和数据操作需要配套的测试 API、账号和菜单权限。</p>
+        </div>
+        <div class="development-links">
+          <a class="button" href="https://github.com/HuaHua-Technophile/ShaoShop-Admin/blob/main/README.md#在本机运行">阅读运行说明<span aria-hidden="true"> ↗</span></a>
+          <a class="text-link" href="https://github.com/HuaHua-Technophile/ShaoShop">查看配套微信小程序<span aria-hidden="true"> ↗</span></a>
+        </div>
+      </div>
     </section>
   </main>
-  <footer class="shell"><p>此页面用于介绍项目源码。</p></footer>
+
+  <footer class="wrap footer">
+    <span>韶商汇后台 · ShaoShop-Admin</span>
+    <a href="#top">回到顶部<span aria-hidden="true"> ↑</span></a>
+  </footer>
 </body>
 </html>
