@@ -40,9 +40,10 @@
         <h1 id="project-title">韶商汇后台 <span lang="en">ShaoShop-Admin</span></h1>
         <p>从整理商品分类和规格，到设置角色、菜单与字典。这个仓库保存了韶商汇商城后台的浏览器端页面和接口调用。</p>
         <div class="hero-links">
-          <a class="button" href="#modules">看看有哪些页面<span aria-hidden="true"> ↓</span></a>
+          <a class="button" href="#routing">从登录看起<span aria-hidden="true"> ↓</span></a>
           <a class="text-link" href="https://github.com/HuaHua-Technophile/ShaoShop-Admin/blob/main/README.md">打开 README<span aria-hidden="true"> ↗</span></a>
         </div>
+        <p class="scope">这里是项目导览。后台要在本机配置测试 API 后使用。</p>
       </div>
       <figure class="hero-media">
         <img src="assets/workbench.jpg" width="1400" height="933" alt="工作台上放着包裹、分类卡片、剪刀与胶带" fetchpriority="high" decoding="async">
@@ -50,11 +51,12 @@
       </figure>
     </section>
 
-    <section class="route-band" aria-labelledby="route-title">
+    <section class="route-band" id="routing" aria-labelledby="route-title">
       <div class="wrap route-inner">
         <div>
           <h2 id="route-title">登录后，菜单决定入口</h2>
           <p>前端读取接口返回的授权菜单，再注册相应路由。工作区会保留访问过的页面标签。</p>
+          <a class="route-next" href="#modules">接着看这些页面怎样分工<span aria-hidden="true"> ↓</span></a>
         </div>
         <ol class="route">
           <li><strong>登录</strong><a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin/blob/main/src/router/index.ts">登录与路由守卫<span aria-hidden="true"> ↗</span></a></li>
@@ -109,7 +111,12 @@
       <div class="wrap development-inner">
         <div>
           <h2 id="development-title">在本机开发</h2>
-          <p>前端使用 Vue 3、TypeScript、Vite 和 Element Plus。实际登录和数据操作需要配套的测试 API、账号和菜单权限。</p>
+          <p>前端使用 Vue 3、TypeScript、Vite 和 Element Plus。联调需要配套的测试 API 和测试账号。</p>
+          <ol class="development-steps">
+            <li>先在本地副本换好测试地址，再移除登录表单的预填值。</li>
+            <li>用干净的浏览器配置打开本机前端，避免沿用已有的登录和菜单状态。</li>
+            <li>如果登录后看不到栏目，检查测试账号的菜单权限与接口返回的路径。</li>
+          </ol>
         </div>
         <div class="development-links">
           <a class="button" href="https://github.com/HuaHua-Technophile/ShaoShop-Admin/blob/main/README.md#在本机运行">阅读运行说明<span aria-hidden="true"> ↗</span></a>

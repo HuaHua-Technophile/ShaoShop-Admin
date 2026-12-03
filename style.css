@@ -34,6 +34,7 @@ h1 { font-family:var(--serif); font-size:clamp(2.55rem,5.4vw,5.4rem); letter-spa
 h1 span { display:block; color:var(--pine); font-family:Georgia,serif; font-size:.51em; letter-spacing:-.035em; margin-top:.32em; font-weight:400; }
 .intro > p:not(.context) { max-width:24em; color:var(--muted); margin-top:1.45rem; font-size:clamp(.99rem,1.5vw,1.14rem); }
 .hero-links,.development-links { display:flex; flex-wrap:wrap; gap:.45rem 1rem; margin-top:1.65rem; align-items:center; }
+.intro > p.scope { margin-top:.7rem; font-size:.84rem; }
 .button,.text-link { min-height:2.8rem; display:inline-flex; align-items:center; gap:.25rem; font-size:.93rem; font-weight:700; }
 .button { background:var(--pine); color:var(--white); padding:.55rem .95rem; text-decoration:none; }
 .button:hover { text-decoration:underline; }
@@ -44,6 +45,8 @@ h1 span { display:block; color:var(--pine); font-family:Georgia,serif; font-size
 .route-inner { display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:1.6rem 3.2rem; padding-block:clamp(2.2rem,5vw,4rem); align-items:center; }
 h2 { font-family:var(--serif); font-weight:800; font-size:clamp(1.78rem,3.1vw,3rem); letter-spacing:-.035em; }
 .route-inner p { margin-top:.8rem; color:#eef3e9; max-width:24em; }
+.route-next { display:inline-flex; align-items:center; gap:.25rem; min-height:2.75rem; margin-top:.35rem; color:var(--white); font-size:.9rem; }
+.route-next:focus-visible { outline-color:#f3ddac; }
 .route { padding:0; list-style:none; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; background:#63806b; border:1px solid #63806b; }
 .route li { background:var(--pine); padding:.9rem .75rem .7rem; min-width:0; }
 .route li strong { display:block; font-size:1rem; }
@@ -64,6 +67,8 @@ h2 { font-family:var(--serif); font-weight:800; font-size:clamp(1.78rem,3.1vw,3r
 .development { background:var(--sage); }
 .development-inner { padding-block:clamp(2rem,4vw,3.8rem); display:grid; grid-template-columns:minmax(0,1fr) auto; gap:.8rem 2rem; align-items:center; }
 .development p { max-width:50ch; margin-top:.75rem; }
+.development-steps { max-width:48ch; margin-top:.8rem; padding-left:1.4rem; }
+.development-steps li + li { margin-top:.35rem; }
 .development-links { margin-top:0; }
 .footer { min-height:5rem; padding-block:.5rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0 1.1rem; font-size:.85rem; color:var(--muted); }
 
