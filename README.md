@@ -1,6 +1,7 @@
 <a name="韶商汇管理端--shaoshop-admin"></a>
+<a name="️-韶商汇管理端--shaoshop-admin"></a>
 
-# 🗃️ 韶商汇管理端 · ShaoShop-Admin
+# 🗃️ 韶商汇管理端
 
 <p align="center">
   <img src="docs/showcase/banner.jpg" width="960" alt="韶商汇管理端封面，包装台上放着包裹和分类卡片">
@@ -8,15 +9,16 @@
 
 **商品分类、标签和规格各有入口。** 这是韶商汇的管理前端。登录后，侧栏根据服务端返回的菜单生成，最近打开的页面显示在顶部标签栏。使用 Vue 3、TypeScript、Vite 和 Element Plus。
 
-[🗂️ 浏览商品模块](#从商品分类看起) · [🔎 核对分类菜单](#在测试环境走一遍商品分类)
+[🗂️ 商品模块](#从商品分类看起) · [🔎 测试菜单](#在测试环境走一遍商品分类)
 
-[项目介绍](https://huahua-technophile.github.io/ShaoShop-Admin/) · [🧰 本机运行](#在本机运行) · [配套小程序](https://github.com/HuaHua-Technophile/ShaoShop)
+[项目页](https://huahua-technophile.github.io/ShaoShop-Admin/) · [🧰 运行](#在本机运行) · [小程序](https://github.com/HuaHua-Technophile/ShaoShop)
 
 *封面为生成插图。*
 
 <a name="在测试环境走一遍商品分类"></a>
+<a name="-在测试环境走一遍商品分类"></a>
 
-## 🔎 在测试环境走一遍商品分类
+## 🔎 分类菜单自测
 
 [![韶商汇管理端菜单流程图，测试账号登录后从接口读取菜单，再从前端视图目录加载页面](docs/showcase/menu-flow.jpg)](docs/showcase/menu-flow.jpg)
 
