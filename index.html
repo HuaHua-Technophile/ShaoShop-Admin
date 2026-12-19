@@ -2,8 +2,37 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
+  <meta name="darkreader-lock">
+  <meta name="color-scheme" content="only light">
+  <meta name="theme-color" content="#ffffff">
+  <script>
+    (() => {
+      const key = 'appearance:' + location.pathname.replace(/index[.]html$/, '');
+      const media = matchMedia('(prefers-color-scheme: dark)');
+      let mode;
+      try { mode = localStorage.getItem(key); } catch {}
+      if (!['light', 'dark'].includes(mode)) mode = 'auto';
+      function apply() {
+        const dark = mode === 'auto' ? media.matches : mode === 'dark';
+        document.documentElement.dataset.scheme = dark ? 'dark' : 'light';
+        document.querySelector('meta[name=color-scheme]').content = dark ? 'dark' : 'only light';
+        document.querySelector('meta[name=theme-color]').content = dark ? '#151719' : '#ffffff';
+      }
+      apply();
+      media.addEventListener('change', apply);
+      document.addEventListener('DOMContentLoaded', () => {
+        const select = document.getElementById('appearance');
+        select.value = mode;
+        select.hidden = false;
+        select.addEventListener('change', () => {
+          mode = select.value;
+          try { localStorage.setItem(key, mode); } catch {}
+          apply();
+        });
+      });
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f3ea">
   <title>韶商汇后台 · ShaoShop-Admin</title>
   <meta name="description" content="ShaoShop-Admin 是韶商汇商城的后台前端。查看商品分类、标签、规格和系统管理的源码，以及启动前端所需的环境。">
   <link rel="canonical" href="https://huahua-technophile.github.io/ShaoShop-Admin/">
@@ -17,7 +46,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="韶商汇后台封面，左侧为项目名，右侧为包裹、分类卡与工作台构成的插图">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=scheme1">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
 <body id="top">
@@ -29,6 +58,7 @@
         <a href="#modules">页面与源码</a>
         <a href="#development">本机开发</a>
         <a href="https://github.com/HuaHua-Technophile/ShaoShop-Admin">GitHub<span aria-hidden="true"> ↗</span></a>
+        <select hidden id="appearance" aria-label="配色"><option value="auto">跟随系统</option><option value="light">浅色</option><option value="dark">深色</option></select>
       </nav>
     </div>
   </header>
