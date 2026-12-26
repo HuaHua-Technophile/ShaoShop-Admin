@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/showcase/banner.jpg" width="960" alt="韶商汇管理端封面，包装台上放着包裹和分类卡片">
+  <img src="https://cdn.jsdelivr.net/gh/HuaHua-Technophile/ShaoShop-Admin@main/docs/showcase/banner.jpg" width="960" alt="韶商汇管理端封面，包装台上放着包裹和分类卡片">
 </p>
 
 <h1 align="center"><a name="韶商汇管理端--shaoshop-admin"></a><a name="️-韶商汇管理端--shaoshop-admin"></a><a name="️-韶商汇管理端"></a>🗃️ 韶商汇管理端</h1>
