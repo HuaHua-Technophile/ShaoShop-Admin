@@ -1,17 +1,28 @@
-<a name="韶商汇管理端--shaoshop-admin"></a>
-<a name="️-韶商汇管理端--shaoshop-admin"></a>
-
-# 🗃️ 韶商汇管理端
-
 <p align="center">
   <img src="docs/showcase/banner.jpg" width="960" alt="韶商汇管理端封面，包装台上放着包裹和分类卡片">
 </p>
 
+<h1 align="center"><a name="韶商汇管理端--shaoshop-admin"></a><a name="️-韶商汇管理端--shaoshop-admin"></a><a name="️-韶商汇管理端"></a>🗃️ 韶商汇管理端</h1>
+
+<div align="center">
+  <a href="#guide-3"><img alt="Vue 3" src="https://img.shields.io/badge/Vue%203-6252ac?style=flat-square"></a>
+  <a href="#guide-4"><img alt="Element Plus" src="https://img.shields.io/badge/Element%20Plus-087c90?style=flat-square"></a>
+  <a href="#guide-2"><img alt="商品分类" src="https://img.shields.io/badge/%E5%95%86%E5%93%81%E5%88%86%E7%B1%BB-7250bd?style=flat-square"></a>
+</div>
+
+<table>
+<tr><td>
+
 **商品分类、标签和规格各有入口。** 这是韶商汇的管理前端。登录后，侧栏根据服务端返回的菜单生成，最近打开的页面显示在顶部标签栏。使用 Vue 3、TypeScript、Vite 和 Element Plus。
 
-[🗂️ 商品模块](#从商品分类看起) · [🔎 测试菜单](#在测试环境走一遍商品分类)
+<div align="center">
 
-[项目页](https://huahua-technophile.github.io/ShaoShop-Admin/) · [🧰 运行](#在本机运行) · [小程序](https://github.com/HuaHua-Technophile/ShaoShop)
+[🗂️ 商品模块](#从商品分类看起) · [🔎 测试菜单](#在测试环境走一遍商品分类)<br>[项目页](https://huahua-technophile.github.io/ShaoShop-Admin/) · [🧰 运行](#在本机运行) · [小程序](https://github.com/HuaHua-Technophile/ShaoShop)
+
+</div>
+
+</td></tr>
+</table>
 
 *封面为生成插图。*
 
@@ -37,6 +48,8 @@
 
 <a name="从商品分类看起"></a>
 
+<a name="guide-2"></a>
+
 ## 🗂️ 从商品分类看起
 
 **拿一个分类核对两件事。** 用名称、分类 ID、父分类 ID 或状态检索，再展开同一行核对子项。需要检查标签或规格时，按下列入口切换到各自页面。
@@ -50,6 +63,8 @@
 商品列表、订单列表、退款申请、优惠券和财务报表等页面仍有占位。GitHub Pages 展示项目说明，管理端登录和数据操作需要另行提供兼容的 API 与测试账号。
 
 <a name="在本机运行"></a>
+
+<a name="guide-3"></a>
 
 ## 🧰 在本机运行
 
@@ -86,6 +101,8 @@ pnpm exec vite build
 测试地址会随前端一起构建。完成上述配置再构建，然后用 `pnpm preview --host 127.0.0.1` 在本机查看产物。
 
 <a name="源码导航"></a>
+
+<a name="guide-4"></a>
 
 ## 🧩 源码导航
 
