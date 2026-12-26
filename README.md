@@ -10,10 +10,11 @@
   <a href="#guide-2"><img alt="商品分类" src="https://img.shields.io/badge/%E5%95%86%E5%93%81%E5%88%86%E7%B1%BB-7250bd?style=flat-square"></a>
 </div>
 
-<table>
-<tr><td>
+<div align="center">
 
 **商品分类、标签和规格各有入口。** 这是韶商汇的管理前端。登录后，侧栏根据服务端返回的菜单生成，最近打开的页面显示在顶部标签栏。使用 Vue 3、TypeScript、Vite 和 Element Plus。
+
+</div>
 
 <div align="center">
 
@@ -21,19 +22,28 @@
 
 </div>
 
-</td></tr>
-</table>
+<div align="center">
 
 *封面为生成插图。*
+
+</div>
 
 <a name="在测试环境走一遍商品分类"></a>
 <a name="-在测试环境走一遍商品分类"></a>
 
 ## 🔎 分类菜单自测
 
-[![韶商汇管理端菜单流程图，测试账号登录后从接口读取菜单，再从前端视图目录加载页面](docs/showcase/menu-flow.jpg)](docs/showcase/menu-flow.jpg)
+<div align="center">
+
+[![韶商汇管理端菜单流程图，测试账号登录后从接口读取菜单，再从前端视图目录加载页面](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/ShaoShop-Admin@main/docs/showcase/menu-flow.jpg)](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/ShaoShop-Admin@main/docs/showcase/menu-flow.jpg)
+
+</div>
+
+<div align="center">
 
 *流程图根据源码绘制，点开可看大图。*
+
+</div>
 
 从具备商品分类权限的测试账号开始。登录后先看侧栏，再到分类页用测试分类名筛选，展开父分类确认子项层级。
 
